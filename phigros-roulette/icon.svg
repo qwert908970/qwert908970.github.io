@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="18%" cy="8%" r="100%">
+      <stop offset="0" stop-color="#34316f"/>
+      <stop offset="0.48" stop-color="#14162c"/>
+      <stop offset="1" stop-color="#090a14"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0.5" stop-color="#b673ff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#b673ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="face" cx="36%" cy="26%" r="80%">
+      <stop offset="0" stop-color="#2c3056"/>
+      <stop offset="0.52" stop-color="#13162a"/>
+      <stop offset="1" stop-color="#080a14"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="270" r="250" fill="url(#glow)"/>
+  <g>
+    <path d="M256 36 A220 220 0 0 1 366.5 54.6 L338.5 110.4 A160 160 0 0 0 256 96 Z" fill="#ff6289"/>
+    <path d="M380.2 61.8 A220 220 0 0 1 459.3 146.2 L400.7 162.8 A160 160 0 0 0 349.4 110.4 Z" fill="#e85fa8"/>
+    <path d="M464.4 164.3 A220 220 0 0 1 480 256 A220 220 0 0 1 464.4 347.7 L407.3 327.1 A160 160 0 0 0 418.5 256 A160 160 0 0 0 407.3 184.9 Z" fill="#b673ff"/>
+    <path d="M459.3 365.8 A220 220 0 0 1 380.2 450.2 L349.4 401.6 A160 160 0 0 0 400.7 350.2 Z" fill="#7f7bff"/>
+    <path d="M366.5 457.4 A220 220 0 0 1 256 476 L256 414 A160 160 0 0 0 338.5 400.5 Z" fill="#61a0ff"/>
+    <path d="M237.5 476 A220 220 0 0 1 145.5 457.4 L173.5 400.5 A160 160 0 0 0 237.5 414 Z" fill="#49b8ef"/>
+    <path d="M131.8 450.2 A220 220 0 0 1 52.7 365.8 L111.3 349.4 A160 160 0 0 0 162.6 400.5 Z" fill="#37e3b2"/>
+    <path d="M47.6 347.7 A220 220 0 0 1 32 256 A220 220 0 0 1 47.6 164.3 L104.7 184.9 A160 160 0 0 0 93.5 256 A160 160 0 0 0 104.7 327.1 Z" fill="#2fd0be"/>
+    <path d="M52.7 146.2 A220 220 0 0 1 131.8 61.8 L162.6 110.4 A160 160 0 0 0 111.3 162.8 Z" fill="#46cbe0"/>
+    <path d="M145.5 54.6 A220 220 0 0 1 237.5 36 L237.5 96 A160 160 0 0 0 173.5 110.4 Z" fill="#57b6f1"/>
+  </g>
+  <circle cx="256" cy="256" r="168" fill="#070812" stroke="rgba(255,255,255,0.18)" stroke-width="3"/>
+  <circle cx="256" cy="256" r="160" fill="url(#face)" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+  <path fill-rule="evenodd" fill="#f7f7ff" d="M181 354 V158 H266 C315 158 345 180 345 219 C345 258 315 280 266 280 H231 V354 Z M231 204 V236 H260 C279 236 291 230 291 219 C291 208 279 204 260 204 Z"/>
+  <path d="M256 98 L221 34 H291 Z" fill="#ffffff"/>
+  <circle cx="256" cy="57" r="7" fill="#0b0d18" opacity="0.5"/>
+  <circle cx="407" cy="102" r="5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="84" cy="322" r="3" fill="#ffffff" opacity="0.55"/>
+  <circle cx="421" cy="388" r="4" fill="#ffffff" opacity="0.45"/>
+</svg>

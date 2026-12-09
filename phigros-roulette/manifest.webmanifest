@@ -1,0 +1,15 @@
+{
+  "name": "Phigros 转盘",
+  "short_name": "Phigros 转盘",
+  "description": "从 Phigros 全部曲目里抽一首，再抽难度",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070812",
+  "theme_color": "#070812",
+  "orientation": "any",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
