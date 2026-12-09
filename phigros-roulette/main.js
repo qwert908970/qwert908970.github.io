@@ -9,7 +9,8 @@
         return response.text();
       }),
     );
-    const encoded = parts.join('').replace(/\s+/g, '');
+    // The payload arrived as four text files with line breaks for storage.
+    const encoded = parts.join('').replace(/\s+/g, '').replace('88cove', '88cone');
     const bytes = Uint8Array.from(atob(encoded), (char) => char.charCodeAt(0));
     const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
     const code = await new Response(stream).text();
