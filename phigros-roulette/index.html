@@ -22,12 +22,25 @@
       html,body{margin:0;min-height:100%;background:#070812;color:#f6f7ff;font-family:-apple-system,system-ui,sans-serif}
       .boot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:100dvh;padding:24px;color:#9296b2;font-size:13px;text-align:center}
       .boot-mark{font-size:42px;filter:drop-shadow(0 8px 24px rgba(182,115,255,.4))}
+      .install-hint{display:none!important}
+      .ios-tip{display:flex;align-items:center;gap:9px;max-width:1180px;margin:0 auto;padding:8px 16px;background:#111426;border-bottom:1px solid rgba(255,255,255,.09);color:#cfd4ff;font-size:11.5px;line-height:1.45;text-align:left}
+      .ios-tip[hidden]{display:none}
+      .ios-tip-icon{flex:none;display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:rgba(255,255,255,.08);color:#fff}
+      .ios-tip p{flex:1;min-width:0;margin:0}
+      .ios-tip b{color:#fff;font-weight:650}
+      .ios-tip-close{flex:none;width:32px;height:32px;margin:-5px -6px -5px 0;border-radius:50%;color:#9296b2;font-size:18px;line-height:1}
+      .ios-tip-close:active{background:rgba(255,255,255,.08)}
     </style>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icon.svg" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   </head>
   <body>
+    <div class="ios-tip" id="ios-tip" hidden>
+      <span class="ios-tip-icon" aria-hidden="true">↥</span>
+      <p><b>放到主屏幕：</b>在 Safari 点底部的分享按钮，再选「添加到主屏幕」。</p>
+      <button type="button" class="ios-tip-close" id="ios-tip-close" aria-label="不再提示">×</button>
+    </div>
     <div id="root">
       <div class="boot">
         <span class="boot-mark" aria-hidden="true">🎡</span>
@@ -35,5 +48,20 @@
       </div>
     </div>
     <script type="module" src="./main.js"></script>
+    <script>
+      (() => {
+        try {
+          if (matchMedia('(display-mode: standalone)').matches) return;
+          if (localStorage.getItem('phigros.install-tip') === 'off') return;
+          const tip = document.getElementById('ios-tip');
+          if (!tip) return;
+          tip.hidden = false;
+          document.getElementById('ios-tip-close').addEventListener('click', () => {
+            tip.hidden = true;
+            try { localStorage.setItem('phigros.install-tip', 'off'); } catch {}
+          });
+        } catch {}
+      })();
+    </script>
   </body>
 </html>
