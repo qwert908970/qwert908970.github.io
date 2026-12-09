@@ -10,19 +10,22 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Phigros 转盘" />
     <title>Phigros 转盘</title>
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="apple-touch-icon" href="./icon.svg" />
-    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <link rel="stylesheet" href="./style.css" />
     <script type="importmap">
       {
         "imports": {
           "react": "https://esm.sh/react@18.3.1",
-          "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime?external=react",
-          "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react"
+          "react-dom": "https://esm.sh/react-dom@18.3.1?external=react"
         }
       }
     </script>
+    <style>
+      html,body{margin:0;min-height:100%;background:#070812;color:#f6f7ff;font-family:-apple-system,system-ui,sans-serif}
+      .boot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:100dvh;padding:24px;color:#9296b2;font-size:13px;text-align:center}
+      .boot-mark{font-size:42px;filter:drop-shadow(0 8px 24px rgba(182,115,255,.4))}
+    </style>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   </head>
   <body>
     <div id="root">
