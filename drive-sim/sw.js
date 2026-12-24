@@ -1,5 +1,7 @@
-const CACHE = 'drive-sim-web-v2';
+// 开车导航 —— 离线缓存外壳（网络优先，保证更新能及时拿到；断网用缓存）
+const CACHE = 'drive-sim-web-v3';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app-0.txt', './app-1.txt', './app-2.txt', './app-3.txt', './app-4.txt', './app-5.txt', './app-6.txt'];
+
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
@@ -11,11 +13,14 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  e.respondWith(caches.match(req).then((cached) => {
-    const fresh = fetch(req).then((resp) => {
-      if (resp && resp.ok) { const copy = resp.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+  // 网络优先：拿到新的就用新的并写回缓存；断网才用缓存
+  e.respondWith(
+    fetch(req).then((resp) => {
+      if (resp && resp.ok) {
+        const copy = resp.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy));
+      }
       return resp;
-    }).catch(() => cached);
-    return cached || fresh;
-  }));
+    }).catch(() => caches.match(req))
+  );
 });
