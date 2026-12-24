@@ -1,4 +1,4 @@
-const CACHE = 'drive-sim-web-v1';
+const CACHE = 'drive-sim-web-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app-0.txt', './app-1.txt', './app-2.txt', './app-3.txt', './app-4.txt', './app-5.txt', './app-6.txt'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
