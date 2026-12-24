@@ -1,0 +1,26 @@
+{
+  "name": "开车导航",
+  "short_name": "开车导航",
+  "description": "第一视角开车：真实地点搜索、多方案路线、真实红绿灯、ETC/人工收费站、方向盘驾驶",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1014",
+  "theme_color": "#0e1014",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

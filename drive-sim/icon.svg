@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <style>
+    .bg { fill: #1A8CFF; }
+    .road { fill: #1B3B66; }
+    .dash { fill: #FFFFFF; stroke: none; }
+    .arrow { fill: #FFFFFF; stroke: none; }
+    .tab .bg { display: none; }
+    .tab .road { fill: #000; }
+    .tab .dash { fill: #fff; }
+    .tab .arrow { fill: #000; }
+  </style>
+  <rect class="bg" width="24" height="24"/>
+  <path class="road" d="M8.4 24 L10.6 9 L13.4 9 L15.6 24 Z"/>
+  <path class="dash" d="M11.6 13 h0.8 v1.4 h-0.8 z M11.6 17.4 h0.8 v1.6 h-0.8 z M11.6 21.4 h0.8 v1.6 h-0.8 z"/>
+  <path class="arrow" d="M12 1.6 L6.2 8.4 L10.4 8.4 L10.7 10.4 L13.3 10.4 L13.6 8.4 L17.8 8.4 Z"/>
+</svg>
