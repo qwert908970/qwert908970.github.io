@@ -1,7 +1,7 @@
 /* 2027 跨年：离线缓存（网络优先，网络太慢或断网时用缓存） */
-const CACHE = 'newyear-2027-v5';
+const CACHE = 'newyear-2027-v6';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'].concat(
-  Array.from({ length: 10 }, (_, i) => './p-' + i + '.txt')
+  Array.from({ length: 11 }, (_, i) => './p-' + i + '.txt')
 );
 
 self.addEventListener('install', (e) => {
