@@ -1,0 +1,17 @@
+{
+  "name": "2027 跨年 · 大肥鱼",
+  "short_name": "跨年 2027",
+  "description": "大肥鱼的 2026 → 2027 跨年页：实时时钟、烟花与气球、23:00 短信提醒、23:59 锁特效、2026 照片回忆总结。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050818",
+  "theme_color": "#050818",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
