@@ -1,6 +1,6 @@
 /* 2027 跨年：离线缓存（网络优先，网络太慢或断网时用缓存） */
-const CACHE = 'newyear-2027-v13';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg',
+const CACHE = 'newyear-2027-v14';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './v.txt',
   './fw-boom-0.txt', './fw-boom-1.txt', './fw-boom-2.txt', './fw-boom-3.txt', './fw-boom-4.txt'].concat(
   Array.from({ length: 12 }, (_, i) => './p-' + i + '.txt')
 );
@@ -23,6 +23,7 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin || !url.pathname.startsWith('/newyear-2027/')) return;
+  const isNav = req.mode === 'navigate' || url.pathname === '/newyear-2027/' || url.pathname === '/newyear-2027/index.html';
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(req, { ignoreSearch: true });
@@ -30,6 +31,12 @@ self.addEventListener('fetch', (e) => {
       if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
       return res;
     }).catch(() => null);
+    if (isNav) {
+      const fresh = await net;
+      if (fresh) return fresh;
+      if (cached) return cached;
+      return new Response('离线中，请联网后再试', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+    }
     const slow = new Promise((resolve) => setTimeout(() => resolve(null), 2500));
     const first = await Promise.race([net, slow]);
     if (first) return first;
