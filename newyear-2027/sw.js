@@ -1,5 +1,5 @@
 /* 2027 跨年：离线缓存（网络优先，网络太慢或断网时用缓存） */
-const CACHE = 'newyear-2027-v8';
+const CACHE = 'newyear-2027-v9';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'].concat(
   Array.from({ length: 11 }, (_, i) => './p-' + i + '.txt')
 );
