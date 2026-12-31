@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050818"/>
+      <stop offset=".55" stop-color="#0b0d2a"/>
+      <stop offset="1" stop-color="#1b1040"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".38" r=".55">
+      <stop offset="0" stop-color="#4b2f80" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#4b2f80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="1" stop-color="#ffd780"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g fill="#fff">
+    <circle cx="43" cy="66" r="1.6" opacity=".7"/><circle cx="101" cy="32" r="1.2" opacity=".55"/>
+    <circle cx="158" cy="88" r="1.5" opacity=".6"/><circle cx="215" cy="42" r="1.2" opacity=".5"/>
+    <circle cx="277" cy="69" r="1.7" opacity=".65"/><circle cx="336" cy="28" r="1.3" opacity=".55"/>
+    <circle cx="397" cy="76" r="1.6" opacity=".6"/><circle cx="452" cy="40" r="1.2" opacity=".5"/>
+    <circle cx="481" cy="120" r="1.4" opacity=".55"/><circle cx="26" cy="150" r="1.5" opacity=".5"/>
+    <circle cx="486" cy="196" r="1.3" opacity=".45"/><circle cx="68" cy="118" r="1.1" opacity=".5"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#ffd57d" stroke-width="3.2">
+      <path d="M256 50v34M256 177v34M148 145l24 24M340 187l24 24M169 90l21 30M322 172l21 30M322 90l-21 30M190 172l-21 30"/>
+    </g>
+    <g fill="#ffd57d">
+      <circle cx="256" cy="44" r="5"/><circle cx="256" cy="213" r="5"/>
+      <circle cx="144" cy="140" r="5"/><circle cx="344" cy="192" r="5"/>
+      <circle cx="168" cy="86" r="4"/><circle cx="324" cy="168" r="4"/>
+      <circle cx="324" cy="86" r="4"/><circle cx="188" cy="168" r="4"/>
+      <circle cx="256" cy="126" r="3"/><circle cx="200" cy="130" r="3"/><circle cx="312" cy="130" r="3"/>
+    </g>
+    <g stroke="#ff8fb8" stroke-width="2.6">
+      <path d="M108 222L84 190M108 222l34-14M108 222l-22 34M108 222l38 10M108 222l-38-8M108 222l4 38M108 222l16-34M108 222l-8-38"/>
+    </g>
+    <g fill="#ff8fb8">
+      <circle cx="84" cy="188" r="4"/><circle cx="144" cy="207" r="4"/><circle cx="84" cy="258" r="4"/>
+      <circle cx="148" cy="234" r="4"/><circle cx="68" cy="212" r="4"/><circle cx="113" cy="262" r="3.5"/>
+    </g>
+    <g stroke="#7ddcff" stroke-width="2.6">
+      <path d="M414 238l24-32M414 238l34 12M414 238l-2 36M414 238l-28 22M414 238l22-38M414 238l-34 10M414 238l40-8M414 238l-24-28"/>
+    </g>
+    <g fill="#7ddcff">
+      <circle cx="440" cy="204" r="4"/><circle cx="451" cy="252" r="4"/><circle cx="411" cy="276" r="4"/>
+      <circle cx="384" cy="262" r="4"/><circle cx="438" cy="198" r="3"/><circle cx="378" cy="248" r="3"/>
+    </g>
+  </g>
+  <g fill="#04050e">
+    <rect x="0" y="402" width="46" height="110"/><rect x="46" y="428" width="40" height="84"/>
+    <rect x="86" y="388" width="44" height="124"/><rect x="130" y="438" width="38" height="74"/>
+    <rect x="168" y="410" width="42" height="102"/><rect x="210" y="446" width="34" height="66"/>
+    <rect x="244" y="400" width="46" height="112"/><rect x="290" y="432" width="38" height="80"/>
+    <rect x="328" y="394" width="44" height="118"/><rect x="372" y="440" width="36" height="72"/>
+    <rect x="408" y="416" width="42" height="96"/><rect x="450" y="436" width="62" height="76"/>
+  </g>
+  <text x="256" y="398" text-anchor="middle" font-family="'Arial Rounded MT Bold','Arial Rounded MT','Arial',sans-serif" font-weight="700" font-size="176" fill="#000" opacity=".55" transform="translate(0,6)">2027</text>
+  <text x="256" y="398" text-anchor="middle" font-family="'Arial Rounded MT Bold','Arial Rounded MT','Arial',sans-serif" font-weight="700" font-size="176" fill="url(#gold)">2027</text>
+</svg>
