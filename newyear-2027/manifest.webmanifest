@@ -4,7 +4,7 @@
   "description": "大肥鱼的 2026 → 2027 跨年页：实时时钟、烟花与气球、23:00 短信提醒、23:59 锁特效、2026 照片回忆总结。",
   "lang": "zh-CN",
   "id": "./",
-  "start_url": "./?v=pwa18",
+  "start_url": "./?v=pwa19",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
