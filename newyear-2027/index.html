@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="跨年 2027">
+<meta name="theme-color" content="#050818">
+<title>2027 跨年 · 大肥鱼</title>
+<style>html,body{margin:0;height:100%;background:#050818;color:#f5f2ff;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}body{display:flex;align-items:center;justify-content:center}#loading{font-size:15px;letter-spacing:.1em;color:rgba(245,242,255,.7);text-align:center;line-height:1.9;padding:24px}#loading small{display:block;font-size:12px;letter-spacing:0;color:rgba(245,242,255,.45);margin-top:8px}</style>
+</head>
+<body>
+<div id="loading">🐟 大肥鱼正在点亮 2027 的夜空…<small>第一次打开需要联网加载一小会儿</small></div>
+<script>
+(function () {
+  var N = 6;
+  var urls = [];
+  for (var i = 0; i < N; i++) urls.push('./p-' + i + '.txt');
+  Promise.all(urls.map(function (u) {
+    return fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); });
+  })).then(function (parts) {
+    var b64 = parts.join('').replace(/\s+/g, '');
+    var rawStr = atob(b64);
+    var bin = new Uint8Array(rawStr.length);
+    for (var j = 0; j < rawStr.length; j++) bin[j] = rawStr.charCodeAt(j);
+    var stream = new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return new Response(stream).text();
+  }).then(function (html) {
+    document.open();
+    document.write(html);
+    document.close();
+  }).catch(function (e) {
+    var el = document.getElementById('loading');
+    if (el) el.innerHTML = '加载失败，请刷新重试<small>' + String(e && e.message || e) + '</small>';
+  });
+})();
+</script>
+</body>
+</html>
