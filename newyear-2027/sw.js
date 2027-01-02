@@ -1,8 +1,8 @@
-/* 2027 跨年：离线缓存（网络优先，网络太慢或断网时用缓存） */
-const CACHE = 'newyear-2027-v15';
+/* 节日 2027：离线缓存（网络优先，网络太慢或断网时用缓存） */
+const CACHE = 'newyear-2027-v16';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './v.txt',
   './fw-boom-0.txt', './fw-boom-1.txt', './fw-boom-2.txt', './fw-boom-3.txt', './fw-boom-4.txt'].concat(
-  Array.from({ length: 12 }, (_, i) => './p-' + i + '.txt')
+  Array.from({ length: 11 }, (_, i) => './p-' + i + '.txt')
 );
 
 self.addEventListener('install', (e) => {
@@ -32,7 +32,6 @@ self.addEventListener('fetch', (e) => {
       return res;
     }).catch(() => null);
     if (isNav) {
-      // 打开页面时必须先拿到最新的壳，网络慢也不退回旧版；只有真断网才用缓存
       const fresh = await net;
       if (fresh) return fresh;
       if (cached) return cached;
